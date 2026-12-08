@@ -154,16 +154,16 @@
     "unsloth-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796365036,
-        "narHash": "sha256-ctnHQSbqqwhsyIMo8jkVTJidpO9cAr28l55tFs5H4Mw=",
+        "lastModified": 1796648031,
+        "narHash": "sha256-izd90TZ+L2tvRkhb8Yq4hZoeCOpFre1BKQMDDYX2KFk=",
         "owner": "unslothai",
         "repo": "unsloth",
-        "rev": "f4b803d35a2b6ef0e3fb5fe8af1fcdf401acd997",
+        "rev": "ec40a4b5e8fc43cf3ea0fcabebb7b8ab6c2b4291",
         "type": "github"
       },
       "original": {
         "owner": "unslothai",
-        "ref": "f4b803d",
+        "ref": "ec40a4b",
         "repo": "unsloth",
         "type": "github"
       }
