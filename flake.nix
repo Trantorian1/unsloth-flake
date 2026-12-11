@@ -7,7 +7,7 @@
 
     opencode-sandbox.url = "github:OpencodeSandbox/opencode-sandbox?ref=feat/opencodev2";
 
-    unsloth-src.url = "github:unslothai/unsloth?ref=ec40a4b";
+    unsloth-src.url = "github:unslothai/unsloth?ref=6c8dd01";
     unsloth-src.flake = false;
   };
 
